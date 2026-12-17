@@ -117,7 +117,7 @@ The human decides from what you write on the board: whether to approve a proposa
 | `undepend ID ON [ON ...]` | Remove dependencies from a proposal |
 | `check` | Validate the board |
 
-Notes and proposals record your name, so the human can tell who did what. Sign with the name of your tool: `claude-code`, `cursor`, `codex`, `gemini`, `copilot`, `opencode`, or another short name for it. Pass `--as cursor` to each command, or set `KANVAS_AGENT=cursor` once if your shell keeps environment variables between commands. When several agents of one tool share the board, add what each one does, as in `cursor-docs`. Unsigned notes show as `agent`.
+Notes and proposals record your name, so the human can tell who did what. Sign as `tool/model`: the name of your tool (`claude-code`, `cursor`, `codex`, `gemini`, `copilot`, `opencode`, or another short name for it), a slash, and the short name of the model you run on, in lowercase without spaces, as in `claude-code/opus-5.5` or `codex/gpt-5`. Take the model from what your environment states about it; if it states none, sign with the tool name alone rather than guess. Pass `--as claude-code/opus-5.5` to each command, or set `KANVAS_AGENT=claude-code/opus-5.5` once if your shell keeps environment variables between commands. When several agents of one tool share the board, add what each one does to the tool name, as in `cursor-docs/sonnet-5.5`. A subagent on another model signs with its own model. Unsigned notes show as `agent`.
 
 ## Long or non-ASCII text
 
