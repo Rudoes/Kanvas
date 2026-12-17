@@ -1,0 +1,22 @@
+{
+  "kanvas": 1,
+  "title": "Kanvas",
+  "groups": [],
+  "tasks": [
+    {
+      "id": "G-01",
+      "title": "sd",
+      "state": "todo",
+      "at": "2026-12-17T16:29:20Z",
+      "by": "human",
+      "desc": "sdsds",
+      "notes": [
+        {
+          "at": "2026-12-17T16:30:45Z",
+          "by": "human",
+          "text": "Started in the board."
+        }
+      ]
+    }
+  ]
+}
